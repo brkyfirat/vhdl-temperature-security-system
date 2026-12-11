@@ -3,7 +3,7 @@
 An autonomous protection system written entirely in VHDL for the Digilent **Basys 3 (Artix-7)** board. It reads ambient temperature from a TMP36 sensor through the on-chip **XADC**, shows it on the 4-digit seven-segment display, and reacts to overheating by opening a servo-driven ventilation hatch, switching on a cooling fan, and raising an audio-visual alarm.
 
 > EEE 102 – Introduction to Digital Circuit Design, Bilkent University (Fall 2025)
-> 🎥 **Demo:** https://youtu.be/612Q1HmldwI · short clip: [docs/demo_clip.mp4](docs/demo_clip.mp4)
+> 🎥 **Demo:** https://youtu.be/612Q1HmldwI 
 
 ![Hardware setup](docs/images/hardware_setup.jpg)
 
